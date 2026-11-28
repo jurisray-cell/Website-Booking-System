@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+button{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    background: linear-gradient(#2dab4a,#377653);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;
+}
+.buttontext{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: wheat;
+    font-size: 3rem;
+
+}
+body{
+    min-height: 100vh;
+    background: linear-gradient(#17ca62, #b0f9b0);
+    font-family: Arial, sans-serif;
+}
+h1 {
+    font-family: 'Coustard', serif;
+    font-weight: 900;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+.hometitle{
+    font-size: 3rem;
+    text-shadow:0 3px 8px #0006;
+    display: flex;
+    justify-content: center;
+    color: white ;
+}
+
+.outlineh {
+    width: 100%;
+    height: 3vh;
+    background-color: #f6a21d;
+}
+.outlinel {
+    width: 100%;
+    height: 3vh;
+    background-color: #f6a21d;
+    position: absolute;
+    bottom: 0%;
+}
+
+.headerbox {
+    width: 100%;
+    height: 8vh;
+    background-color: #242424;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 8vh;
+    font-size: 1.8rem;
+    color: #fdc77d;
+    font-family: 'Coustard', serif;
+    font-weight: 400; size-adjust: calc();
+}
+.table-box {
+    margin: 0 auto;
+    background: rgb(4, 82, 4);
+    width: 90%;
+    max-width: 700px;
+}
+
+.table-box {
+    margin: 0 auto;
+    justify-content: center;
+    background: rgb(4, 82, 4);
+    width: 60%;
+}
+
+.table-row {
+    display: table;
+    width: 85%;
+    margin: 10px auto;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 12px 0;
+    color: white;
+    font-size: 1rem;
+}
+.table-rowh {
+    display: table;
+    width: 85%;
+    margin: 10px auto;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 12px 0;
+    color: white;
+    font-size: 1.1rem;
+    background: rgb(14, 165, 14);
+}
+.introtext{
+
+    display: flex;
+    justify-content: center;
+    height: 20vh;
+    margin: 0 auto;
+    justify-content: center;
+    width: 60%;
+    color: white;
+    font-size: large;
+}
+.table-row:nth-of-type(3),
+.table-row:nth-of-type(5) {
+    background-color: rgba(0, 120, 40, 0.15);
+}
+
+.table-row:nth-of-type(4),
+.table-row:nth-of-type(6) {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+
+.buttonsection{
+    display: flex;
+    flex: wrap; 
+    gap: 40px;   
+    border-radius: 25px;
+    font-size: 45px;
+}
+.BoxPerColleges{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 150px;
+    background: rgb(4, 82, 4);
+    width: 90%;
+    font-size: 45px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+}
+.department-button:hover {
+  background-color: #35684e;
+}
+.back-link{
+    display: block;
+    margin-top: 25px;
+    margin-left: 5px;
+    font-weight: bold;
+    color: #064d29;
+}
+
+@media (max-width: 600px){
+    
+    .headerbox {
+        width: fit-content;
+        height: 12vh;
+    }
+    .title{
+        font-size: 1.2rem;
+        width: 80%;
+        height: 12vh    ;
+    }
+    .hometitle{
+        font-size: 1.5rem;
+    }
+}
